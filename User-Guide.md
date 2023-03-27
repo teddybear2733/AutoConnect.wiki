@@ -41,7 +41,12 @@ Setup
 1. In Navigate to the Code folder and run the following command.
 * ```bash ./setup_environment.sh```
 1. This will install all necessary APT packages and set the submodules to the correct branches
+
+Add Additional Applications
 1. Navigate to Code/AutoConnetApp/Applications and you will see the default apps. Add any new applications to this folder that you would like to.
+
+Building for other devices (For users with Yocto Knowledge)
+1.
 
 
 
