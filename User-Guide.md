@@ -1,4 +1,4 @@
-## Turnkey Setup
+## Turnkey Setup (Preferred Method)
 
 1. Go to -> [Base Images](https://github.com/teddybear2733/AutoConnect/blob/main/Base%20Images/) and download the corresponding Raspberry Pi image for your hardware.
 1. Visit the [Raspberry Pi](https://www.raspberrypi.com/software/) website and download the Raspberry Pi Imager
