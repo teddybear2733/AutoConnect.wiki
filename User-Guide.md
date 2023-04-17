@@ -1,5 +1,17 @@
 ## Turnkey Setup (Preferred Method)
 
+Current Version:
+1. Go to -> [Base Images](https://github.com/teddybear2733/AutoConnect/blob/main/Base%20Images/) and download the corresponding Raspberry Pi image for your hardware.
+1. Select the .wic.bz2 file downloaded in step 1 and write to your SD card.
+1. Run ```umount ~/media/<username>/<sdcard_name>```
+1. Run ```sudo apt-get install bmap-tools bunzip2```
+1. Run ```bunzip2 -f <name of bz2 file>```
+1. Run ```sudo bmaptool create -o RPI.bmap <name of wic file>```
+1. Run ```lsblk``` and see where your sd card is mounted and remember it. Should be /dev/sd*
+1. Run ```sudo bmaptool copy --bmap RPI.bmap <name of wic file> </dev/ from step above>```
+1. Wait for it to finish then simply boot up the raspberry pi
+
+Future Version
 1. Go to -> [Base Images](https://github.com/teddybear2733/AutoConnect/blob/main/Base%20Images/) and download the corresponding Raspberry Pi image for your hardware.
 1. Visit the [Raspberry Pi](https://www.raspberrypi.com/software/) website and download the Raspberry Pi Imager
 1. Select the .img file downloaded in step 1 and write to your SD card.
